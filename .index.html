@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M.by.M | كروشي مصنوع يدوياً</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat@2.4.3/dist/style.css" rel="stylesheet">
+<style>
+  :root{
+    --plum:#4a2545; --rose:#b23a62; --pink:#f6dbe4;
+    --bg:#fbf8fb; --sage:#dce8df; --text:#33232f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+  h1,h2,h3,.logo{font-family:'Baloo Bhaijaan 2',sans-serif;line-height:1.35}
+  .wrap{width:min(960px,100% - 2.5rem);margin-inline:auto}
+
+  header{padding:1rem 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .logo{font-size:1.6rem;font-weight:800;color:var(--plum);direction:ltr}
+  nav a{color:var(--plum);text-decoration:none;font-weight:500;margin-inline-start:1.2rem}
+  nav a:hover{color:var(--rose)}
+
+  .hero{background:var(--pink);text-align:center;padding:4.5rem 0;
+    border-block:3px dashed var(--rose)}
+  .hero h1{font-size:clamp(2rem,7vw,3.4rem);color:var(--plum)}
+  .hero p{max-width:34rem;margin:1rem auto 2rem;font-size:1.15rem}
+
+  .btn{display:inline-block;background:var(--plum);color:#fff;border:0;border-radius:50px;
+    padding:.75rem 1.8rem;font:700 1rem 'Tajawal',sans-serif;text-decoration:none;cursor:pointer}
+  .btn:hover{background:var(--rose)}
+  .btn.light{background:transparent;color:var(--plum);border:2px solid var(--plum)}
+  .btn.light:hover{background:var(--plum);color:#fff}
+
+  section{padding:3.5rem 0}
+  h2{font-size:2rem;color:var(--plum);text-align:center;margin-bottom:2rem}
+
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+  .card{background:#fff;border:2px dashed #dcb8c8;border-radius:20px;padding:1.5rem}
+  .card span{font-size:2rem}
+  .card h3{color:var(--rose);font-size:1.25rem}
+  .note{margin-top:1.5rem;background:var(--sage);border-radius:20px;padding:1.5rem;text-align:center}
+
+  .contact{text-align:center;background:var(--pink)}
+  .contact p{margin-bottom:1.5rem}
+  .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem}
+
+  footer{background:var(--plum);color:#fff;text-align:center;padding:1.5rem 1rem 6rem}
+
+  /* ألوان واتجاه الشات */
+  :root{
+    --chat--color--primary:#4a2545;
+    --chat--color-primary:#4a2545;
+    --chat--color--secondary:#b23a62;
+    --chat--color-secondary:#b23a62;
+    --chat--header--background:#4a2545;
+    --chat--toggle--background:#b23a62;
+    --chat--border-radius:14px;
+    --chat--window--width:min(400px, calc(100vw - 2rem));
+    --chat--window--height:min(600px, calc(100vh - 8rem));
+  }
+  #n8n-chat{direction:rtl;font-family:'Tajawal',sans-serif}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">M.by.M</div>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="wrap">
+      <h1>كل غرزة معمولة بإيدينا 🧶</h1>
+      <p>أهلاً بك في M.by.M، نصنع قطع كروشي يدوية حسب طلبك، بالألوان والأحجام اللي بتحبها، بعناية وإتقان.</p>
+      <a href="#services" class="btn">شوف خدماتنا</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>خدماتنا</h2>
+      <div class="services">
+        <div class="card"><span>👗</span><h3>الملابس</h3><p>قطع كروشي مريحة وأنيقة على مقاسك.</p></div>
+        <div class="card"><span>🎀</span><h3>الإكسسوارات</h3><p>لمسات صغيرة تكمّل إطلالتك.</p></div>
+        <div class="card"><span>👜</span><h3>الحقائب</h3><p>حقائب عملية بتصاميم فريدة وألوان من اختيارك.</p></div>
+        <div class="card"><span>🏡</span><h3>ديكورات المنزل</h3><p>قطع دافئة تضيف شخصية لبيتك.</p></div>
+        <div class="card"><span>🎁</span><h3>الهدايا المميزة</h3><p>هدية مصنوعة خصيصاً لشخص تحبه.</p></div>
+      </div>
+      <p class="note"><strong>تصميم حسب الطلب:</strong> اختار اللون والحجم، ونحن ننفذ قطعتك بلمسة خاصة.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>تواصل معنا</h2>
+      <p>عندك فكرة أو طلب خاص؟ راسلنا ونساعدك تختار قطعتك.</p>
+      <div class="actions">
+        <button class="btn" id="openChat">ابدأ المحادثة</button>
+        <a class="btn light" href="https://wa.me/ضع_رقم_الواتساب_هنا" target="_blank" rel="noopener">واتساب</a>
+        <a class="btn light" href="https://instagram.com/ضع_اسم_الحساب_هنا" target="_blank" rel="noopener">إنستغرام</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> M.by.M، صُنع يدوياً بحب</footer>
+
+<div id="n8n-chat"></div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('openChat').addEventListener('click', () => {
+    const toggle = document.querySelector('.chat-window-toggle');
+    if (toggle) toggle.click();
+  });
+</script>
+
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat@2.4.3/dist/chat.bundle.es.js';
+
+  createChat({
+    webhookUrl: 'Chat URLا',
+    target: '#n8n-chat',
+    showWelcomeScreen: true,
+    initialMessages: ['أهلاً وسهلاً 👋', 'كيف أقدر أساعدك اليوم؟'],
+    defaultLanguage: 'en',
+    i18n: {
+      en: {
+        title: 'أهلاً بك 👋',
+        subtitle: 'اسألني أي شي',
+        footer: '',
+        inputPlaceholder:
